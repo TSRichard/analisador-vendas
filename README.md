@@ -2,8 +2,6 @@
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
 [![Pandas](https://img.shields.io/badge/Pandas-2.0-green.svg)](https://pandas.pydata.org/)
-![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
-![Pandas](https://img.shields.io/badge/Pandas-2.0-green.svg)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-3.5-orange.svg)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
