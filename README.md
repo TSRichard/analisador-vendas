@@ -1,2 +1,32 @@
-# analisador-vendas
-Analisador de vendas em Python com pandas e matplotlib
+# 📊 Analisador de Vendas
+
+[![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
+[![Pandas](https://img.shields.io/badge/Pandas-2.0-green.svg)](https://pandas.pydata.org/)
+
+## 🎯 O que este projeto faz
+Analisa automaticamente vendas de um CSV e gera:
+- Relatório completo em TXT
+- Gráfico de barras com média destacada
+- Estatísticas como total, média, dia mais vendido
+
+## 🚀 Como usar
+```bash
+# Clone o repositório
+git clone seu-repo
+
+# Instale as dependências
+pip install -r requirements.txt
+
+# Execute
+python 01_analisador_vendas/analisador.py
+
+```
+## 👨‍💻 Autor
+**Richard Teixeira**
+```
+Estudante de Sistemas de Informação apaixonado por tecnologia.
+📚 Atualmente: HTML, CSS e Python
+🎯 Meta: Primeira oportunidade como desenvolvedor
+```
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TSRichard)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tsrichard/)
