@@ -17,12 +17,12 @@ Analisa automaticamente vendas de um CSV e gera:
 ![Gráfico de Vendas](analisador_vendas/output/grafico_vendas.png)
 
 ### Relatório:
-
+```
 Total de vendas: R$ 22.060,50
 Média por venda: R$ 1.470,70
 Dias acima da média: 7
 Categoria que mais vendeu: eletronicos
-
+```
 ## 🚀 Como usar
 ```bash
 # Clone o repositório
