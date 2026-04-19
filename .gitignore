@@ -1,0 +1,37 @@
+# Ambiente virtual
+venv/
+.venv/
+env/
+.env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos de output do seu projeto (opcional - depende se quer subir os gráficos)
+# Se NÃO quiser subir os gráficos para o GitHub, descomente as linhas abaixo:
+# output/*.png
+# output/*.txt
+
+# Arquivos de configuração do VSCode
+.vscode/
+*.code-workspace
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos de log
+*.log
+
+# Arquivos de banco de dados
+*.db
+*.sqlite
+
+# Chaves e senhas
+.env
+.secrets
+*.key
+*.pem
