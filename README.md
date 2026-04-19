@@ -28,8 +28,6 @@ Categoria que mais vendeu: eletronicos
 # Clone o repositório
 git clone https://github.com/TSRichard/analisador-vendas.git
 cd analisador-vendas
-pip install -r requirements.txt
-python analisador_vendas/analisador.py
 
 # Instale as dependências
 pip install -r requirements.txt
